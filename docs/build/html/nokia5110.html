@@ -1,0 +1,426 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nokia5110 module &mdash; Micropico FM Receiver with Digital Tuning  documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="rotary_encoder module" href="rotary_encoder.html" />
+    <link rel="prev" title="main module" href="main.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Micropico FM Receiver with Digital Tuning
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Project Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="readme_sections.html">README Sections</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_01_1_problem_statement_solution_summary.html">1. Problem Statement &amp; Solution Summary</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_01_1_problem_statement_solution_summary.html#problem-statement">Problem Statement</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_01_1_problem_statement_solution_summary.html#solution">Solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_01_1_problem_statement_solution_summary.html#radio-data-system-rds">Radio Data System (RDS)</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_02_2_team_members_contributions.html">2. Team Members &amp; Contributions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_03_3_project_structure.html">3. Project Structure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_04_4_hardware_inventory_assumptions.html">4. Hardware Inventory &amp; Assumptions</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_04_4_hardware_inventory_assumptions.html#bill-of-materials">Bill of Materials</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_04_4_hardware_inventory_assumptions.html#key-assumptions-limitations">Key Assumptions &amp; Limitations</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_05_5_wiring_diagram_pinout_connection.html">5. Wiring Diagram &amp; Pinout Connection</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_05_5_wiring_diagram_pinout_connection.html#hardware-pin-mapping-table">Hardware Pin Mapping Table</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_06_6_software_architecture_classes.html">6. Software Architecture &amp; Classes</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_06_6_software_architecture_classes.html#component-class-justification">Component Class Justification</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_07_7_timing_concurrency_plan.html">7. Timing &amp; Concurrency Plan</a></li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_08_8_setup_operating_instructions.html">8. Setup &amp; Operating Instructions</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_08_8_setup_operating_instructions.html#prerequisites-dependencies">Prerequisites &amp; Dependencies</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_08_8_setup_operating_instructions.html#installation">Installation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_08_8_setup_operating_instructions.html#operating-instructions">Operating Instructions</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_09_9_evidence_of_testing.html">9. Evidence of Testing</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_09_9_evidence_of_testing.html#prototype-screenshots">Prototype Screenshots</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_09_9_evidence_of_testing.html#individual-components-testing">Individual Components Testing</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_10_10_deliverables_presentation_links.html">10. Deliverables &amp; Presentation Links</a></li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_11_11_license.html">11. License</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Code Reference</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="modules.html">src</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="config.html">config module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="config.html#source-code">Source Code</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="main.html">main module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="main.html#source-code">Source Code</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">nokia5110 module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#source-code">Source Code</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="rotary_encoder.html">rotary_encoder module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="rotary_encoder.html#rotary_encoder.RotaryEncoder"><code class="docutils literal notranslate"><span class="pre">RotaryEncoder</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="rotary_encoder.html#rotary_encoder.RotaryEncoder.TRANSITIONS"><code class="docutils literal notranslate"><span class="pre">RotaryEncoder.TRANSITIONS</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="rotary_encoder.html#rotary_encoder.RotaryEncoder.update"><code class="docutils literal notranslate"><span class="pre">RotaryEncoder.update()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="rotary_encoder.html#source-code">Source Code</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="si4703.html">si4703 module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="si4703.html#si4703.Si4703"><code class="docutils literal notranslate"><span class="pre">Si4703</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.ADDRESS"><code class="docutils literal notranslate"><span class="pre">Si4703.ADDRESS</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.FREQUENCY_BASE"><code class="docutils literal notranslate"><span class="pre">Si4703.FREQUENCY_BASE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.MAX_FREQUENCY"><code class="docutils literal notranslate"><span class="pre">Si4703.MAX_FREQUENCY</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.MIN_FREQUENCY"><code class="docutils literal notranslate"><span class="pre">Si4703.MIN_FREQUENCY</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.RDSR_BIT"><code class="docutils literal notranslate"><span class="pre">Si4703.RDSR_BIT</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.STC_BIT"><code class="docutils literal notranslate"><span class="pre">Si4703.STC_BIT</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.TUNE_BIT"><code class="docutils literal notranslate"><span class="pre">Si4703.TUNE_BIT</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.get_rssi"><code class="docutils literal notranslate"><span class="pre">Si4703.get_rssi()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.poll_tuning"><code class="docutils literal notranslate"><span class="pre">Si4703.poll_tuning()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.read_rds"><code class="docutils literal notranslate"><span class="pre">Si4703.read_rds()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.read_registers"><code class="docutils literal notranslate"><span class="pre">Si4703.read_registers()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.set_frequency"><code class="docutils literal notranslate"><span class="pre">Si4703.set_frequency()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.set_mute"><code class="docutils literal notranslate"><span class="pre">Si4703.set_mute()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.set_volume"><code class="docutils literal notranslate"><span class="pre">Si4703.set_volume()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.start_tuning"><code class="docutils literal notranslate"><span class="pre">Si4703.start_tuning()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.write_registers"><code class="docutils literal notranslate"><span class="pre">Si4703.write_registers()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="si4703.html#source-code">Source Code</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Micropico FM Receiver with Digital Tuning</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="modules.html">src</a></li>
+      <li class="breadcrumb-item active">nokia5110 module</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/nokia5110.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="nokia5110-module">
+<h1>nokia5110 module<a class="headerlink" href="#nokia5110-module" title="Link to this heading"></a></h1>
+<section id="source-code">
+<h2>Source Code<a class="headerlink" href="#source-code" title="Link to this heading"></a></h2>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">  1</span><span class="sd">"""</span>
+<span class="linenos">  2</span><span class="sd">============================================================</span>
+<span class="linenos">  3</span><span class="sd">Project: MicroPython FM Receiver 2026</span>
+<span class="linenos">  4</span><span class="sd">File: nokia5110.py</span>
+<span class="linenos">  5</span>
+<span class="linenos">  6</span><span class="sd">Description:</span>
+<span class="linenos">  7</span><span class="sd">Custom Nokia 5110 / PCD8544 SPI display driver.</span>
+<span class="linenos">  8</span><span class="sd">Renders the radio UI and transmits only changed framebuffer</span>
+<span class="linenos">  9</span><span class="sd">bytes using differential page/column updates.</span>
+<span class="linenos"> 10</span>
+<span class="linenos"> 11</span><span class="sd">Author: MicroPython FM Receiver 2026 Team</span>
+<span class="linenos"> 12</span>
+<span class="linenos"> 13</span><span class="sd">Implementation:</span>
+<span class="linenos"> 14</span><span class="sd">Original implementation developed for this project.</span>
+<span class="linenos"> 15</span>
+<span class="linenos"> 16</span><span class="sd">Technical References:</span>
+<span class="linenos"> 17</span><span class="sd">- Philips PCD8544 LCD Controller Datasheet</span>
+<span class="linenos"> 18</span><span class="sd">- MicroPython FrameBuffer Documentation</span>
+<span class="linenos"> 19</span><span class="sd">- McAuser MicroPython PCD8544:</span>
+<span class="linenos"> 20</span><span class="sd">  https://github.com/mcauser/micropython-pcd8544</span>
+<span class="linenos"> 21</span><span class="sd">============================================================</span>
+<span class="linenos"> 22</span><span class="sd">"""</span>
+<span class="linenos"> 23</span>
+<span class="linenos"> 24</span><span class="kn">from</span><span class="w"> </span><span class="nn">machine</span><span class="w"> </span><span class="kn">import</span> <span class="n">Pin</span><span class="p">,</span> <span class="n">SPI</span>
+<span class="linenos"> 25</span><span class="kn">import</span><span class="w"> </span><span class="nn">framebuf</span>
+<span class="linenos"> 26</span><span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+<span class="linenos"> 27</span>
+<span class="linenos"> 28</span>
+<span class="linenos"> 29</span><span class="k">class</span><span class="w"> </span><span class="nc">Nokia5110</span><span class="p">:</span>
+<span class="linenos"> 30</span>    <span class="n">WIDTH</span> <span class="o">=</span> <span class="mi">84</span>
+<span class="linenos"> 31</span>    <span class="n">HEIGHT</span> <span class="o">=</span> <span class="mi">48</span>
+<span class="linenos"> 32</span>    <span class="n">PAGE_COUNT</span> <span class="o">=</span> <span class="mi">6</span>
+<span class="linenos"> 33</span>    <span class="n">MERGE_GAP</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="linenos"> 34</span>
+<span class="linenos"> 35</span>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">spi_id</span><span class="p">,</span> <span class="n">sck_pin</span><span class="p">,</span> <span class="n">mosi_pin</span><span class="p">,</span> <span class="n">dc_pin</span><span class="p">,</span>
+<span class="linenos"> 36</span>                 <span class="n">cs_pin</span><span class="p">,</span> <span class="n">reset_pin</span><span class="p">,</span> <span class="n">baudrate</span><span class="o">=</span><span class="mi">1000000</span><span class="p">,</span>
+<span class="linenos"> 37</span>                 <span class="n">contrast</span><span class="o">=</span><span class="mh">0xB8</span><span class="p">,</span> <span class="n">rotate_180</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+<span class="linenos"> 38</span>
+<span class="linenos"> 39</span>        <span class="bp">self</span><span class="o">.</span><span class="n">rotate_180</span> <span class="o">=</span> <span class="n">rotate_180</span>
+<span class="linenos"> 40</span>        <span class="bp">self</span><span class="o">.</span><span class="n">spi</span> <span class="o">=</span> <span class="n">SPI</span><span class="p">(</span>
+<span class="linenos"> 41</span>            <span class="n">spi_id</span><span class="p">,</span>
+<span class="linenos"> 42</span>            <span class="n">baudrate</span><span class="o">=</span><span class="n">baudrate</span><span class="p">,</span>
+<span class="linenos"> 43</span>            <span class="n">polarity</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="linenos"> 44</span>            <span class="n">phase</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="linenos"> 45</span>            <span class="n">sck</span><span class="o">=</span><span class="n">Pin</span><span class="p">(</span><span class="n">sck_pin</span><span class="p">),</span>
+<span class="linenos"> 46</span>            <span class="n">mosi</span><span class="o">=</span><span class="n">Pin</span><span class="p">(</span><span class="n">mosi_pin</span><span class="p">)</span>
+<span class="linenos"> 47</span>        <span class="p">)</span>
+<span class="linenos"> 48</span>
+<span class="linenos"> 49</span>        <span class="bp">self</span><span class="o">.</span><span class="n">cs</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">cs_pin</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">OUT</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="linenos"> 50</span>        <span class="bp">self</span><span class="o">.</span><span class="n">dc</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">dc_pin</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">OUT</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos"> 51</span>        <span class="bp">self</span><span class="o">.</span><span class="n">reset</span> <span class="o">=</span> <span class="n">Pin</span><span class="p">(</span><span class="n">reset_pin</span><span class="p">,</span> <span class="n">Pin</span><span class="o">.</span><span class="n">OUT</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="linenos"> 52</span>
+<span class="linenos"> 53</span>        <span class="bp">self</span><span class="o">.</span><span class="n">buffer</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">HEIGHT</span> <span class="o">//</span> <span class="mi">8</span><span class="p">)</span>
+<span class="linenos"> 54</span>        <span class="bp">self</span><span class="o">.</span><span class="n">framebuffer</span> <span class="o">=</span> <span class="n">framebuf</span><span class="o">.</span><span class="n">FrameBuffer</span><span class="p">(</span>
+<span class="linenos"> 55</span>            <span class="bp">self</span><span class="o">.</span><span class="n">buffer</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">HEIGHT</span><span class="p">,</span> <span class="n">framebuf</span><span class="o">.</span><span class="n">MONO_VLSB</span>
+<span class="linenos"> 56</span>        <span class="p">)</span>
+<span class="linenos"> 57</span>
+<span class="linenos"> 58</span>        <span class="c1"># Invalid initial image forces the first complete framebuffer write.</span>
+<span class="linenos"> 59</span>        <span class="bp">self</span><span class="o">.</span><span class="n">previous_output</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">([</span><span class="mh">0xFF</span><span class="p">]</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">buffer</span><span class="p">))</span>
+<span class="linenos"> 60</span>        <span class="bp">self</span><span class="o">.</span><span class="n">last_bytes_sent</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 61</span>        <span class="bp">self</span><span class="o">.</span><span class="n">last_runs_sent</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 62</span>
+<span class="linenos"> 63</span>        <span class="bp">self</span><span class="o">.</span><span class="n">initialize</span><span class="p">(</span><span class="n">contrast</span><span class="p">)</span>
+<span class="linenos"> 64</span>
+<span class="linenos"> 65</span>    <span class="k">def</span><span class="w"> </span><span class="nf">send_command</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+<span class="linenos"> 66</span>        <span class="bp">self</span><span class="o">.</span><span class="n">dc</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos"> 67</span>        <span class="bp">self</span><span class="o">.</span><span class="n">cs</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos"> 68</span>        <span class="bp">self</span><span class="o">.</span><span class="n">spi</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="nb">bytes</span><span class="p">([</span><span class="n">value</span><span class="p">]))</span>
+<span class="linenos"> 69</span>        <span class="bp">self</span><span class="o">.</span><span class="n">cs</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="linenos"> 70</span>
+<span class="linenos"> 71</span>    <span class="k">def</span><span class="w"> </span><span class="nf">initialize</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">contrast</span><span class="p">):</span>
+<span class="linenos"> 72</span>        <span class="bp">self</span><span class="o">.</span><span class="n">reset</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos"> 73</span>        <span class="n">time</span><span class="o">.</span><span class="n">sleep_ms</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span>
+<span class="linenos"> 74</span>        <span class="bp">self</span><span class="o">.</span><span class="n">reset</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="linenos"> 75</span>        <span class="n">time</span><span class="o">.</span><span class="n">sleep_ms</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span>
+<span class="linenos"> 76</span>
+<span class="linenos"> 77</span>        <span class="bp">self</span><span class="o">.</span><span class="n">send_command</span><span class="p">(</span><span class="mh">0x21</span><span class="p">)</span>
+<span class="linenos"> 78</span>        <span class="bp">self</span><span class="o">.</span><span class="n">send_command</span><span class="p">(</span><span class="n">contrast</span><span class="p">)</span>
+<span class="linenos"> 79</span>        <span class="bp">self</span><span class="o">.</span><span class="n">send_command</span><span class="p">(</span><span class="mh">0x04</span><span class="p">)</span>
+<span class="linenos"> 80</span>        <span class="bp">self</span><span class="o">.</span><span class="n">send_command</span><span class="p">(</span><span class="mh">0x14</span><span class="p">)</span>
+<span class="linenos"> 81</span>        <span class="bp">self</span><span class="o">.</span><span class="n">send_command</span><span class="p">(</span><span class="mh">0x20</span><span class="p">)</span>
+<span class="linenos"> 82</span>        <span class="bp">self</span><span class="o">.</span><span class="n">send_command</span><span class="p">(</span><span class="mh">0x0C</span><span class="p">)</span>
+<span class="linenos"> 83</span>        <span class="bp">self</span><span class="o">.</span><span class="n">clear</span><span class="p">()</span>
+<span class="linenos"> 84</span>
+<span class="linenos"> 85</span>    <span class="k">def</span><span class="w"> </span><span class="nf">_build_output</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="linenos"> 86</span>        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">rotate_180</span><span class="p">:</span>
+<span class="linenos"> 87</span>            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">buffer</span>
+<span class="linenos"> 88</span>
+<span class="linenos"> 89</span>        <span class="n">output</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">buffer</span><span class="p">))</span>
+<span class="linenos"> 90</span>        <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span><span class="p">):</span>
+<span class="linenos"> 91</span>            <span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">HEIGHT</span><span class="p">):</span>
+<span class="linenos"> 92</span>                <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">framebuffer</span><span class="o">.</span><span class="n">pixel</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">):</span>
+<span class="linenos"> 93</span>                    <span class="n">new_x</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">x</span>
+<span class="linenos"> 94</span>                    <span class="n">new_y</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">HEIGHT</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">y</span>
+<span class="linenos"> 95</span>                    <span class="n">index</span> <span class="o">=</span> <span class="p">(</span><span class="n">new_y</span> <span class="o">//</span> <span class="mi">8</span><span class="p">)</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span> <span class="o">+</span> <span class="n">new_x</span>
+<span class="linenos"> 96</span>                    <span class="n">output</span><span class="p">[</span><span class="n">index</span><span class="p">]</span> <span class="o">|=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="p">(</span><span class="n">new_y</span> <span class="o">%</span> <span class="mi">8</span><span class="p">)</span>
+<span class="linenos"> 97</span>        <span class="k">return</span> <span class="n">output</span>
+<span class="linenos"> 98</span>
+<span class="linenos"> 99</span>    <span class="k">def</span><span class="w"> </span><span class="nf">_write_data_run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">page</span><span class="p">,</span> <span class="n">x_start</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
+<span class="linenos">100</span>        <span class="bp">self</span><span class="o">.</span><span class="n">cs</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos">101</span>        <span class="bp">self</span><span class="o">.</span><span class="n">dc</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos">102</span>        <span class="bp">self</span><span class="o">.</span><span class="n">spi</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="nb">bytes</span><span class="p">((</span><span class="mh">0x40</span> <span class="o">|</span> <span class="n">page</span><span class="p">,</span> <span class="mh">0x80</span> <span class="o">|</span> <span class="n">x_start</span><span class="p">)))</span>
+<span class="linenos">103</span>        <span class="bp">self</span><span class="o">.</span><span class="n">dc</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="linenos">104</span>        <span class="bp">self</span><span class="o">.</span><span class="n">spi</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+<span class="linenos">105</span>        <span class="bp">self</span><span class="o">.</span><span class="n">cs</span><span class="o">.</span><span class="n">value</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="linenos">106</span>
+<span class="linenos">107</span>    <span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="linenos">108</span><span class="w">        </span><span class="sd">"""Transmit changed byte runs only; identical frames cause no I/O."""</span>
+<span class="linenos">109</span>        <span class="n">output</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_build_output</span><span class="p">()</span>
+<span class="linenos">110</span>        <span class="bp">self</span><span class="o">.</span><span class="n">last_bytes_sent</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos">111</span>        <span class="bp">self</span><span class="o">.</span><span class="n">last_runs_sent</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos">112</span>
+<span class="linenos">113</span>        <span class="k">for</span> <span class="n">page</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">PAGE_COUNT</span><span class="p">):</span>
+<span class="linenos">114</span>            <span class="n">base</span> <span class="o">=</span> <span class="n">page</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span>
+<span class="linenos">115</span>            <span class="n">x</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos">116</span>
+<span class="linenos">117</span>            <span class="k">while</span> <span class="n">x</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span><span class="p">:</span>
+<span class="linenos">118</span>                <span class="k">while</span> <span class="p">(</span>
+<span class="linenos">119</span>                    <span class="n">x</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span> <span class="ow">and</span>
+<span class="linenos">120</span>                    <span class="n">output</span><span class="p">[</span><span class="n">base</span> <span class="o">+</span> <span class="n">x</span><span class="p">]</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">previous_output</span><span class="p">[</span><span class="n">base</span> <span class="o">+</span> <span class="n">x</span><span class="p">]</span>
+<span class="linenos">121</span>                <span class="p">):</span>
+<span class="linenos">122</span>                    <span class="n">x</span> <span class="o">+=</span> <span class="mi">1</span>
+<span class="linenos">123</span>
+<span class="linenos">124</span>                <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span><span class="p">:</span>
+<span class="linenos">125</span>                    <span class="k">break</span>
+<span class="linenos">126</span>
+<span class="linenos">127</span>                <span class="n">start</span> <span class="o">=</span> <span class="n">x</span>
+<span class="linenos">128</span>                <span class="n">last_changed</span> <span class="o">=</span> <span class="n">x</span>
+<span class="linenos">129</span>                <span class="n">x</span> <span class="o">+=</span> <span class="mi">1</span>
+<span class="linenos">130</span>
+<span class="linenos">131</span>                <span class="k">while</span> <span class="n">x</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span><span class="p">:</span>
+<span class="linenos">132</span>                    <span class="n">current</span> <span class="o">=</span> <span class="n">base</span> <span class="o">+</span> <span class="n">x</span>
+<span class="linenos">133</span>                    <span class="k">if</span> <span class="n">output</span><span class="p">[</span><span class="n">current</span><span class="p">]</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">previous_output</span><span class="p">[</span><span class="n">current</span><span class="p">]:</span>
+<span class="linenos">134</span>                        <span class="n">last_changed</span> <span class="o">=</span> <span class="n">x</span>
+<span class="linenos">135</span>                        <span class="n">x</span> <span class="o">+=</span> <span class="mi">1</span>
+<span class="linenos">136</span>                    <span class="k">elif</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">last_changed</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">MERGE_GAP</span><span class="p">:</span>
+<span class="linenos">137</span>                        <span class="n">x</span> <span class="o">+=</span> <span class="mi">1</span>
+<span class="linenos">138</span>                    <span class="k">else</span><span class="p">:</span>
+<span class="linenos">139</span>                        <span class="k">break</span>
+<span class="linenos">140</span>
+<span class="linenos">141</span>                <span class="n">end</span> <span class="o">=</span> <span class="n">last_changed</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos">142</span>                <span class="n">data</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">output</span><span class="p">[</span><span class="n">base</span> <span class="o">+</span> <span class="n">start</span><span class="p">:</span><span class="n">base</span> <span class="o">+</span> <span class="n">end</span><span class="p">])</span>
+<span class="linenos">143</span>                <span class="bp">self</span><span class="o">.</span><span class="n">_write_data_run</span><span class="p">(</span><span class="n">page</span><span class="p">,</span> <span class="n">start</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
+<span class="linenos">144</span>                <span class="bp">self</span><span class="o">.</span><span class="n">previous_output</span><span class="p">[</span><span class="n">base</span> <span class="o">+</span> <span class="n">start</span><span class="p">:</span><span class="n">base</span> <span class="o">+</span> <span class="n">end</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span>
+<span class="linenos">145</span>
+<span class="linenos">146</span>                <span class="bp">self</span><span class="o">.</span><span class="n">last_bytes_sent</span> <span class="o">+=</span> <span class="nb">len</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+<span class="linenos">147</span>                <span class="bp">self</span><span class="o">.</span><span class="n">last_runs_sent</span> <span class="o">+=</span> <span class="mi">1</span>
+<span class="linenos">148</span>
+<span class="linenos">149</span>        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">last_bytes_sent</span>
+<span class="linenos">150</span>
+<span class="linenos">151</span>    <span class="k">def</span><span class="w"> </span><span class="nf">clear</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="linenos">152</span>        <span class="bp">self</span><span class="o">.</span><span class="n">framebuffer</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos">153</span>        <span class="bp">self</span><span class="o">.</span><span class="n">update</span><span class="p">()</span>
+<span class="linenos">154</span>
+<span class="linenos">155</span>    <span class="k">def</span><span class="w"> </span><span class="nf">show_message</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">message</span><span class="p">):</span>
+<span class="linenos">156</span>        <span class="n">fb</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">framebuffer</span>
+<span class="linenos">157</span>        <span class="n">fb</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos">158</span>        <span class="n">message</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">message</span><span class="p">)[:</span><span class="mi">10</span><span class="p">]</span>
+<span class="linenos">159</span>        <span class="n">x</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">message</span><span class="p">)</span> <span class="o">*</span> <span class="mi">8</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>
+<span class="linenos">160</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">message</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">161</span>        <span class="bp">self</span><span class="o">.</span><span class="n">update</span><span class="p">()</span>
+<span class="linenos">162</span>
+<span class="linenos">163</span>    <span class="k">def</span><span class="w"> </span><span class="nf">show_radio</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">frequency</span><span class="p">,</span> <span class="n">preset_index</span><span class="p">,</span> <span class="n">rssi</span><span class="p">,</span>
+<span class="linenos">164</span>                   <span class="n">station</span><span class="o">=</span><span class="s2">""</span><span class="p">,</span> <span class="n">radiotext</span><span class="o">=</span><span class="s2">""</span><span class="p">,</span> <span class="n">muted</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
+<span class="linenos">165</span><span class="w">        </span><span class="sd">"""Main page: preset and frequency, RDS, numeric RSSI and bars."""</span>
+<span class="linenos">166</span>        <span class="n">fb</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">framebuffer</span>
+<span class="linenos">167</span>        <span class="n">fb</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos">168</span>
+<span class="linenos">169</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"P</span><span class="si">{}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">preset_index</span> <span class="o">+</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">170</span>        <span class="n">frequency_text</span> <span class="o">=</span> <span class="s2">"</span><span class="si">{}</span><span class="s2">.</span><span class="si">{}</span><span class="s2">MHz"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">frequency</span> <span class="o">//</span> <span class="mi">10</span><span class="p">,</span> <span class="n">frequency</span> <span class="o">%</span> <span class="mi">10</span><span class="p">)</span>
+<span class="linenos">171</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">frequency_text</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">frequency_text</span><span class="p">)</span> <span class="o">*</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">172</span>        <span class="n">fb</span><span class="o">.</span><span class="n">hline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">173</span>
+<span class="linenos">174</span>        <span class="n">station</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">station</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+<span class="linenos">175</span>        <span class="k">if</span> <span class="n">muted</span><span class="p">:</span>
+<span class="linenos">176</span>            <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"MUTED"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">177</span>        <span class="k">elif</span> <span class="n">station</span><span class="p">:</span>
+<span class="linenos">178</span>            <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">station</span><span class="p">[:</span><span class="mi">8</span><span class="p">],</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">179</span>        <span class="k">else</span><span class="p">:</span>
+<span class="linenos">180</span>            <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"NO RDS"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">181</span>
+<span class="linenos">182</span>        <span class="k">if</span> <span class="n">radiotext</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">muted</span><span class="p">:</span>
+<span class="linenos">183</span>            <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">radiotext</span><span class="p">)[:</span><span class="mi">10</span><span class="p">],</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">28</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">184</span>
+<span class="linenos">185</span>        <span class="c1"># Keep numeric RSSI separate from three level bars.</span>
+<span class="linenos">186</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"RSSI:</span><span class="si">{}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">rssi</span><span class="p">),</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">39</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">187</span>        <span class="k">if</span> <span class="n">rssi</span> <span class="o">&gt;=</span> <span class="mi">15</span><span class="p">:</span>
+<span class="linenos">188</span>            <span class="n">fb</span><span class="o">.</span><span class="n">fill_rect</span><span class="p">(</span><span class="mi">66</span><span class="p">,</span> <span class="mi">43</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">189</span>        <span class="k">if</span> <span class="n">rssi</span> <span class="o">&gt;=</span> <span class="mi">30</span><span class="p">:</span>
+<span class="linenos">190</span>            <span class="n">fb</span><span class="o">.</span><span class="n">fill_rect</span><span class="p">(</span><span class="mi">72</span><span class="p">,</span> <span class="mi">41</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">191</span>        <span class="k">if</span> <span class="n">rssi</span> <span class="o">&gt;=</span> <span class="mi">45</span><span class="p">:</span>
+<span class="linenos">192</span>            <span class="n">fb</span><span class="o">.</span><span class="n">fill_rect</span><span class="p">(</span><span class="mi">78</span><span class="p">,</span> <span class="mi">39</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">193</span>
+<span class="linenos">194</span>        <span class="bp">self</span><span class="o">.</span><span class="n">update</span><span class="p">()</span>
+<span class="linenos">195</span>
+<span class="linenos">196</span>    <span class="k">def</span><span class="w"> </span><span class="nf">show_volume</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">volume</span><span class="p">):</span>
+<span class="linenos">197</span>        <span class="n">fb</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">framebuffer</span>
+<span class="linenos">198</span>        <span class="n">fb</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos">199</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"VOLUME"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">200</span>        <span class="n">fb</span><span class="o">.</span><span class="n">hline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">201</span>        <span class="n">value</span> <span class="o">=</span> <span class="s2">"VOL: </span><span class="si">{}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">volume</span><span class="p">)</span>
+<span class="linenos">202</span>        <span class="n">x</span> <span class="o">=</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="o">*</span> <span class="mi">8</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span>
+<span class="linenos">203</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">204</span>        <span class="bp">self</span><span class="o">.</span><span class="n">update</span><span class="p">()</span>
+<span class="linenos">205</span>
+<span class="linenos">206</span>    <span class="k">def</span><span class="w"> </span><span class="nf">show_presets</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">preset_index</span><span class="p">,</span> <span class="n">frequency</span><span class="p">):</span>
+<span class="linenos">207</span>        <span class="n">fb</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">framebuffer</span>
+<span class="linenos">208</span>        <span class="n">fb</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="linenos">209</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"PRESET"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">210</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"MODE"</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">211</span>        <span class="n">fb</span><span class="o">.</span><span class="n">hline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">WIDTH</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">212</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"P</span><span class="si">{}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">preset_index</span> <span class="o">+</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">19</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">213</span>
+<span class="linenos">214</span>        <span class="k">if</span> <span class="n">frequency</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<span class="linenos">215</span>            <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"EMPTY"</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">19</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">216</span>        <span class="k">else</span><span class="p">:</span>
+<span class="linenos">217</span>            <span class="n">value</span> <span class="o">=</span> <span class="s2">"</span><span class="si">{}</span><span class="s2">.</span><span class="si">{}</span><span class="s2">MHz"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">frequency</span> <span class="o">//</span> <span class="mi">10</span><span class="p">,</span> <span class="n">frequency</span> <span class="o">%</span> <span class="mi">10</span><span class="p">)</span>
+<span class="linenos">218</span>            <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">19</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">219</span>
+<span class="linenos">220</span>        <span class="n">fb</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="s2">"CLICK SAVE"</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">37</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="linenos">221</span>        <span class="bp">self</span><span class="o">.</span><span class="n">update</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="main.html" class="btn btn-neutral float-left" title="main module" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="rotary_encoder.html" class="btn btn-neutral float-right" title="rotary_encoder module" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Robert Tarnita, Daniel Marchis, Comsa Danut.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

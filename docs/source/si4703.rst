@@ -1,0 +1,14 @@
+si4703 module
+=============
+
+.. automodule:: si4703
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+Source Code
+-----------
+
+.. literalinclude:: ../../src/si4703.py
+   :language: python
+   :linenos:

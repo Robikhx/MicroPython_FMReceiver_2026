@@ -1,0 +1,287 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>config module &mdash; Micropico FM Receiver with Digital Tuning  documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="main module" href="main.html" />
+    <link rel="prev" title="src" href="modules.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Micropico FM Receiver with Digital Tuning
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Project Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="readme_sections.html">README Sections</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_01_1_problem_statement_solution_summary.html">1. Problem Statement &amp; Solution Summary</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_01_1_problem_statement_solution_summary.html#problem-statement">Problem Statement</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_01_1_problem_statement_solution_summary.html#solution">Solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_01_1_problem_statement_solution_summary.html#radio-data-system-rds">Radio Data System (RDS)</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_02_2_team_members_contributions.html">2. Team Members &amp; Contributions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_03_3_project_structure.html">3. Project Structure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_04_4_hardware_inventory_assumptions.html">4. Hardware Inventory &amp; Assumptions</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_04_4_hardware_inventory_assumptions.html#bill-of-materials">Bill of Materials</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_04_4_hardware_inventory_assumptions.html#key-assumptions-limitations">Key Assumptions &amp; Limitations</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_05_5_wiring_diagram_pinout_connection.html">5. Wiring Diagram &amp; Pinout Connection</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_05_5_wiring_diagram_pinout_connection.html#hardware-pin-mapping-table">Hardware Pin Mapping Table</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_06_6_software_architecture_classes.html">6. Software Architecture &amp; Classes</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_06_6_software_architecture_classes.html#component-class-justification">Component Class Justification</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_07_7_timing_concurrency_plan.html">7. Timing &amp; Concurrency Plan</a></li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_08_8_setup_operating_instructions.html">8. Setup &amp; Operating Instructions</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_08_8_setup_operating_instructions.html#prerequisites-dependencies">Prerequisites &amp; Dependencies</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_08_8_setup_operating_instructions.html#installation">Installation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_08_8_setup_operating_instructions.html#operating-instructions">Operating Instructions</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_09_9_evidence_of_testing.html">9. Evidence of Testing</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_09_9_evidence_of_testing.html#prototype-screenshots">Prototype Screenshots</a></li>
+<li class="toctree-l3"><a class="reference internal" href="readme_section_09_9_evidence_of_testing.html#individual-components-testing">Individual Components Testing</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_10_10_deliverables_presentation_links.html">10. Deliverables &amp; Presentation Links</a></li>
+<li class="toctree-l2"><a class="reference internal" href="readme_section_11_11_license.html">11. License</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Code Reference</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="modules.html">src</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">config module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#source-code">Source Code</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="main.html">main module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="main.html#source-code">Source Code</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="nokia5110.html">nokia5110 module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="nokia5110.html#source-code">Source Code</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="rotary_encoder.html">rotary_encoder module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="rotary_encoder.html#rotary_encoder.RotaryEncoder"><code class="docutils literal notranslate"><span class="pre">RotaryEncoder</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="rotary_encoder.html#rotary_encoder.RotaryEncoder.TRANSITIONS"><code class="docutils literal notranslate"><span class="pre">RotaryEncoder.TRANSITIONS</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="rotary_encoder.html#rotary_encoder.RotaryEncoder.update"><code class="docutils literal notranslate"><span class="pre">RotaryEncoder.update()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="rotary_encoder.html#source-code">Source Code</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="si4703.html">si4703 module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="si4703.html#si4703.Si4703"><code class="docutils literal notranslate"><span class="pre">Si4703</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.ADDRESS"><code class="docutils literal notranslate"><span class="pre">Si4703.ADDRESS</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.FREQUENCY_BASE"><code class="docutils literal notranslate"><span class="pre">Si4703.FREQUENCY_BASE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.MAX_FREQUENCY"><code class="docutils literal notranslate"><span class="pre">Si4703.MAX_FREQUENCY</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.MIN_FREQUENCY"><code class="docutils literal notranslate"><span class="pre">Si4703.MIN_FREQUENCY</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.RDSR_BIT"><code class="docutils literal notranslate"><span class="pre">Si4703.RDSR_BIT</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.STC_BIT"><code class="docutils literal notranslate"><span class="pre">Si4703.STC_BIT</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.TUNE_BIT"><code class="docutils literal notranslate"><span class="pre">Si4703.TUNE_BIT</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.get_rssi"><code class="docutils literal notranslate"><span class="pre">Si4703.get_rssi()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.poll_tuning"><code class="docutils literal notranslate"><span class="pre">Si4703.poll_tuning()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.read_rds"><code class="docutils literal notranslate"><span class="pre">Si4703.read_rds()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.read_registers"><code class="docutils literal notranslate"><span class="pre">Si4703.read_registers()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.set_frequency"><code class="docutils literal notranslate"><span class="pre">Si4703.set_frequency()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.set_mute"><code class="docutils literal notranslate"><span class="pre">Si4703.set_mute()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.set_volume"><code class="docutils literal notranslate"><span class="pre">Si4703.set_volume()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.start_tuning"><code class="docutils literal notranslate"><span class="pre">Si4703.start_tuning()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="si4703.html#si4703.Si4703.write_registers"><code class="docutils literal notranslate"><span class="pre">Si4703.write_registers()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="si4703.html#source-code">Source Code</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Micropico FM Receiver with Digital Tuning</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="modules.html">src</a></li>
+      <li class="breadcrumb-item active">config module</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/config.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="module-config">
+<span id="config-module"></span><h1>config module<a class="headerlink" href="#module-config" title="Link to this heading"></a></h1>
+<p>Description:
+Central configuration for GPIO assignments, bus settings,
+radio frequencies, volume, encoder timing and polling.</p>
+<p>Author: MicroPython FM Receiver 2026 Team</p>
+<p>Implementation:
+Original project configuration.</p>
+<p>Technical References:
+- Raspberry Pi Pico / RP2040 Documentation
+- MicroPython machine module documentation
+============================================================</p>
+<section id="source-code">
+<h2>Source Code<a class="headerlink" href="#source-code" title="Link to this heading"></a></h2>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="sd">"""</span>
+<span class="linenos"> 2</span><span class="sd">============================================================</span>
+<span class="linenos"> 3</span><span class="sd">Project: MicroPython FM Receiver 2026</span>
+<span class="linenos"> 4</span><span class="sd">File: config.py</span>
+<span class="linenos"> 5</span>
+<span class="linenos"> 6</span><span class="sd">Description:</span>
+<span class="linenos"> 7</span><span class="sd">Central configuration for GPIO assignments, bus settings,</span>
+<span class="linenos"> 8</span><span class="sd">radio frequencies, volume, encoder timing and polling.</span>
+<span class="linenos"> 9</span>
+<span class="linenos">10</span><span class="sd">Author: MicroPython FM Receiver 2026 Team</span>
+<span class="linenos">11</span>
+<span class="linenos">12</span><span class="sd">Implementation:</span>
+<span class="linenos">13</span><span class="sd">Original project configuration.</span>
+<span class="linenos">14</span>
+<span class="linenos">15</span><span class="sd">Technical References:</span>
+<span class="linenos">16</span><span class="sd">- Raspberry Pi Pico / RP2040 Documentation</span>
+<span class="linenos">17</span><span class="sd">- MicroPython machine module documentation</span>
+<span class="linenos">18</span><span class="sd">============================================================</span>
+<span class="linenos">19</span><span class="sd">"""</span>
+<span class="linenos">20</span>
+<span class="linenos">21</span><span class="c1"># Si4703 FM tuner - I2C0</span>
+<span class="linenos">22</span><span class="n">I2C_ID</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos">23</span><span class="n">I2C_SDA_PIN</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="linenos">24</span><span class="n">I2C_SCL_PIN</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="linenos">25</span><span class="n">TUNER_RESET_PIN</span> <span class="o">=</span> <span class="mi">6</span>
+<span class="linenos">26</span><span class="n">TUNER_ADDRESS</span> <span class="o">=</span> <span class="mh">0x10</span>
+<span class="linenos">27</span><span class="n">I2C_FREQUENCY</span> <span class="o">=</span> <span class="mi">100000</span>
+<span class="linenos">28</span>
+<span class="linenos">29</span><span class="c1"># Nokia 5110 display - SPI0</span>
+<span class="linenos">30</span><span class="n">SPI_ID</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos">31</span><span class="n">SPI_SCK_PIN</span> <span class="o">=</span> <span class="mi">18</span>
+<span class="linenos">32</span><span class="n">SPI_MOSI_PIN</span> <span class="o">=</span> <span class="mi">19</span>
+<span class="linenos">33</span><span class="n">DISPLAY_DC_PIN</span> <span class="o">=</span> <span class="mi">20</span>
+<span class="linenos">34</span><span class="n">DISPLAY_CS_PIN</span> <span class="o">=</span> <span class="mi">17</span>
+<span class="linenos">35</span><span class="n">DISPLAY_RESET_PIN</span> <span class="o">=</span> <span class="mi">21</span>
+<span class="linenos">36</span><span class="n">DISPLAY_BAUDRATE</span> <span class="o">=</span> <span class="mi">1000000</span>
+<span class="linenos">37</span><span class="n">DISPLAY_CONTRAST</span> <span class="o">=</span> <span class="mh">0xB8</span>
+<span class="linenos">38</span><span class="n">DISPLAY_ROTATE_180</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="linenos">39</span>
+<span class="linenos">40</span><span class="c1"># KY-040 rotary encoder - matching README and tests/test_encode.py</span>
+<span class="linenos">41</span><span class="n">ENCODER_CLK_PIN</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="linenos">42</span><span class="n">ENCODER_DT_PIN</span> <span class="o">=</span> <span class="mi">11</span>
+<span class="linenos">43</span><span class="n">ENCODER_BUTTON_PIN</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="linenos">44</span><span class="n">ENCODER_DIRECTION</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="linenos">45</span><span class="n">ENCODER_STEPS_PER_CLICK</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="linenos">46</span><span class="n">BUTTON_DEBOUNCE_MS</span> <span class="o">=</span> <span class="mi">35</span>
+<span class="linenos">47</span><span class="n">DOUBLE_CLICK_MS</span> <span class="o">=</span> <span class="mi">350</span>
+<span class="linenos">48</span><span class="n">LONG_PRESS_MS</span> <span class="o">=</span> <span class="mi">800</span>
+<span class="linenos">49</span>
+<span class="linenos">50</span><span class="c1"># FM radio settings. Frequencies use 0.1 MHz units.</span>
+<span class="linenos">51</span><span class="n">START_FREQUENCY</span> <span class="o">=</span> <span class="mi">990</span>       <span class="c1"># 99.0 MHz</span>
+<span class="linenos">52</span><span class="n">MIN_FREQUENCY</span> <span class="o">=</span> <span class="mi">875</span>         <span class="c1"># 87.5 MHz</span>
+<span class="linenos">53</span><span class="n">MAX_FREQUENCY</span> <span class="o">=</span> <span class="mi">1080</span>        <span class="c1"># 108.0 MHz</span>
+<span class="linenos">54</span><span class="n">FREQUENCY_STEP</span> <span class="o">=</span> <span class="mi">1</span>          <span class="c1"># 0.1 MHz</span>
+<span class="linenos">55</span><span class="n">START_VOLUME</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="linenos">56</span><span class="n">MIN_VOLUME</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos">57</span><span class="n">MAX_VOLUME</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="linenos">58</span>
+<span class="linenos">59</span><span class="c1"># Presets. None represents an empty slot.</span>
+<span class="linenos">60</span><span class="n">PRESETS</span> <span class="o">=</span> <span class="p">[</span><span class="mi">875</span><span class="p">,</span> <span class="mi">901</span><span class="p">,</span> <span class="mi">995</span><span class="p">,</span> <span class="mi">1025</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]</span>
+<span class="linenos">61</span><span class="n">PRESET_FILE</span> <span class="o">=</span> <span class="s2">"presets.json"</span>
+<span class="linenos">62</span>
+<span class="linenos">63</span><span class="c1"># Tuner polling. RDSR is held for at least 40 ms by the Si4703,</span>
+<span class="linenos">64</span><span class="c1"># therefore poll faster than that to avoid missing available groups.</span>
+<span class="linenos">65</span><span class="n">RSSI_UPDATE_MS</span> <span class="o">=</span> <span class="mi">500</span>
+<span class="linenos">66</span><span class="n">RDS_UPDATE_MS</span> <span class="o">=</span> <span class="mi">30</span>
+<span class="linenos">67</span><span class="n">TUNING_POLL_MS</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="linenos">68</span><span class="n">TUNING_TIMEOUT_MS</span> <span class="o">=</span> <span class="mi">1500</span>
+<span class="linenos">69</span><span class="n">NOTIFICATION_DURATION_MS</span> <span class="o">=</span> <span class="mi">2000</span>
+<span class="linenos">70</span>
+<span class="linenos">71</span><span class="c1"># Main loop remains short; encoder rotation is captured by GPIO IRQs.</span>
+<span class="linenos">72</span><span class="n">MAIN_LOOP_SLEEP_MS</span> <span class="o">=</span> <span class="mi">1</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="modules.html" class="btn btn-neutral float-left" title="src" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="main.html" class="btn btn-neutral float-right" title="main module" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Robert Tarnita, Daniel Marchis, Comsa Danut.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
